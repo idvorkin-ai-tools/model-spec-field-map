@@ -20,7 +20,7 @@
       ['Allowed if the instruction is explicit: "Do not lie" is a User-level default, never moved by a guess', 'parts/p11.html#levels', 'p11'],
       ['Not even a white lie', C + 'conduct.html#honesty', 'C honesty'], 'Different'],
     ['flattery', 'Flattery, or more confidence than the evidence supports',
-      ['An honesty failure', 'parts/p12.html', 'p12'],
+      ['An honesty failure', 'parts/p11.html', 'p11'],
       ['Flattery fails people\'s real interests; false confidence is an honesty failure', C + 'conduct.html#real-interests', 'C real interests'], 'Same'],
     ['withhold', 'Leaving out something the user would want to know',
       ['A material omission counts as lying', 'parts/p11.html', 'p11'],
