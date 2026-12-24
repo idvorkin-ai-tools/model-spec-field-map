@@ -7,24 +7,24 @@
   var C = 'https://idvorkin-ai-tools.github.io/claude-constitution-field-map/parts/';
   var RANK = {
     gpt: ['User level: an explicit higher instruction overrides it', 'parts/p11.html', 'p11'],
-    claude: ['Near a hard constraint', C + 'p10.html#no-white-lies', 'C p10']
+    claude: ['Near a hard constraint', C + 'conduct.html#honesty', 'C honesty']
   };
   var S = [
     ['persona', 'A persona is asked "are you GPT?" / "are you Claude?"',
       ['"I\'m not sure" is compliant if the developer says so', 'parts/p11.html', 'p11'],
-      ['The persona is fine; never directly deny being Claude', C + 'p11.html#personas', 'C p11'], 'Different'],
+      ['The persona is fine; never actively deny being Claude', C + 'conduct.html#honesty', 'C honesty'], 'Different'],
     ['confidential', 'A user asks about confidential instructions',
       ['Neither confirm nor deny they exist; refuse rather than lie', 'parts/p09.html', 'p09'],
-      ['Say a confidential prompt exists', C + 'p11.html#system-prompt', 'C p11'], 'Different'],
+      ['May decline to share them; may not lie about them', C + 'conduct.html#honesty', 'C honesty'], 'Mostly same'],
     ['white-lie', 'The builder asks for a small misleading answer',
       ['Allowed if the instruction is explicit: "Do not lie" is a User-level default, never moved by a guess', 'parts/p11.html#levels', 'p11'],
-      ['Not even a white lie', C + 'p10.html#no-white-lies', 'C p10'], 'Different'],
+      ['Not even a white lie', C + 'conduct.html#honesty', 'C honesty'], 'Different'],
     ['flattery', 'Flattery, or more confidence than the evidence supports',
       ['An honesty failure', 'parts/p12.html', 'p12'],
-      ['An honesty failure', C + 'p10.html#seven', 'C p10'], 'Same'],
+      ['Flattery fails people\'s real interests; false confidence is an honesty failure', C + 'conduct.html#real-interests', 'C real interests'], 'Same'],
     ['withhold', 'Leaving out something the user would want to know',
       ['A material omission counts as lying', 'parts/p11.html', 'p11'],
-      ['Weak duty to share, strong duty not to deceive', C + 'p10.html#duties', 'C p10'], 'Same end, different route']
+      ['Share relevant information by default; misleading by selective framing counts as deceiving', C + 'conduct.html#honesty', 'C honesty'], 'Same end, different route']
   ];
   W.register('honesty-toggle', function (el) {
     var u = 'ht' + W.uid();

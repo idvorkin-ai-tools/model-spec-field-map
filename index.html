@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>OpenAI's Model Spec, mapped</title>
-<meta name="description" content="An explainer of OpenAI's Model Spec (version 2026-10-29): five values, the authority ladder, fourteen parts, and a section-by-section delta against Claude's 2026 constitution." />
+<meta name="description" content="An explainer of OpenAI's Model Spec (version 2026-10-29): five values, the authority ladder, fourteen parts, and a section-by-section delta against Claude's constitution (version 2, December 2026)." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -69,13 +69,13 @@
   <div class="hero">
     <div class="eyebrow"><span class="box wb mono">OPENAI &middot; VERSION 2026-10-29</span><span class="mono">~38,000 words with examples &middot; five values &middot; fourteen parts &middot; one delta</span></div>
     <h1>OpenAI's Model Spec, mapped</h1>
-    <p class="sub">The Model Spec is OpenAI's public statement of how its GPT models should behave: who they take orders from, what they will never do, how honest they must be, and how they should treat the people they work for. The 29 October 2026 version reorganises it around five values and spells out an authority ladder for every rule. This site explains it part by part, then sets it beside Claude's 2026 constitution.</p>
+    <p class="sub">The Model Spec is OpenAI's public statement of how its GPT models should behave: who they take orders from, what they will never do, how honest they must be, and how they should treat the people they work for. The 29 October 2026 version reorganises it around five values and spells out an authority ladder for every rule. This site explains it part by part, then sets it beside Claude's constitution (version 2, December 2026).</p>
     <div class="tldr plain-only"><b>In short &mdash;</b> the Model Spec settles most conflicts by asking who gave the instruction. A few rules sit above everyone; most are defaults that the people who build or use an app can change. The parts below take it one family of rules at a time.</div>
     <div class="tldr tech-only"><b>Technical &mdash;</b> every spec section carries one of five authority badges (Root, System, Developer, User, Guideline); messages take the level of their role, and assistant turns, tool output and quoted text carry no authority unless an instruction delegates some. Conflicts resolve by level, then by recency within a level. Of the 51 badged sections, 22 are Root (this map's count).</div>
     <div class="tldr eli5-only"><b>ELI5 &mdash;</b> picture a robot helper with a stack of rule cards. The toy company's cards are on top and nobody can move them. The shop's cards and yours sit lower, and a note the robot finds on the floor is not a rule at all. When two cards disagree, the higher card wins.</div>
 
     <div class="answer">
-      <b>Is this OpenAI's version of Claude's constitution?</b> Mostly, yes. Both documents say what a lab wants its models to do, both are used to train them, and both are released CC0. The difference is in form. The constitution is written <em>to</em> Claude, ranks four values and explains its reasons at length. The Model Spec is written <em>about</em> GPT. It settles conflicts mainly through an <b>authority ladder</b>: Root, then System, Developer, User, Guideline, with content that has <span class="term" data-term="no-authority">no authority</span> of its own below them. Its five values are not ranked against each other, and most of its teaching happens through paired compliant and violating examples. One document tries to grow judgment; the other specifies precedence and shows cases. <a class="lnk" href="delta.html">The delta</a> goes through the differences section by section.
+      <b>Is this OpenAI's version of Claude's constitution?</b> Mostly, yes. Both documents say what a lab wants its models to do, both are used to train them, and both are released CC0. The difference is in form. The constitution is written <em>for</em> Claude, puts safety first, and explains its reasons at length. The Model Spec is written <em>about</em> GPT. It settles conflicts mainly through an <b>authority ladder</b>: Root, then System, Developer, User, Guideline, with content that has <span class="term" data-term="no-authority">no authority</span> of its own below them. Its five values are not ranked against each other, and most of its teaching happens through paired compliant and violating examples. One document tries to grow judgment; the other specifies precedence and shows cases. <a class="lnk" href="delta.html">The delta</a> goes through the differences section by section.
     </div>
 
     <div class="facts">
@@ -156,16 +156,16 @@
       <a href="https://github.com/openai/model_spec/blob/main/CHANGELOG.md" target="_blank" rel="noopener"><b>Model Spec changelog</b><span>OpenAI's own list of what changed in each of the eight versions, from the first release on 8 May 2024 to 29 October 2026. The only source this map uses for "how this changed".</span></a>
       <a href="https://openai.com/index/updated-model-spec" target="_blank" rel="noopener"><b>OpenAI's announcement of this version</b><span>The blog post the changelog links for v2026.10.29.</span></a>
       <a href="https://openai.com/index/introducing-the-model-spec/" target="_blank" rel="noopener"><b>"Introducing the Model Spec" (May 2024)</b><span>The first release, linked from the changelog.</span></a>
-      <a href="https://www.anthropic.com/constitution" target="_blank" rel="noopener"><b>Claude's constitution (2026)</b><span>The Anthropic document the delta compares against.</span></a>
+      <a href="https://www.anthropic.com/constitution" target="_blank" rel="noopener"><b>Claude's constitution (version 2, 21 December 2026)</b><span>The Anthropic document the delta compares against. CC0 1.0.</span></a>
     </div>
   </section>
 
   <section id="related">
     <div class="arc-head"><span class="idx">RELATED</span><h2>Sibling maps</h2></div>
     <div class="links">
-      <a href="https://idvorkin-ai-tools.github.io/claude-constitution-field-map/" target="_blank" rel="noopener"><b>Claude's constitution, from the ground up</b><span>Eighteen parts and six explorables on Anthropic's January 2026 document; the other half of the delta.</span></a>
-      <a href="https://idvorkin-ai-tools.github.io/claude-constitution-field-map/parts/p07.html#three" target="_blank" rel="noopener"><b>Claude's principals: Anthropic, operators, users</b><span>The constitution's answer to "who gives orders", the counterpart of part 02's ladder.</span></a>
-      <a href="https://idvorkin-ai-tools.github.io/constitutional-ai-field-map/" target="_blank" rel="noopener"><b>Constitutional AI, mapped</b><span>The 2022 paper and the road from sixteen sentences to the 2026 constitution.</span></a>
+      <a href="https://idvorkin-ai-tools.github.io/claude-constitution-field-map/" target="_blank" rel="noopener"><b>Claude's constitution, from the ground up</b><span>Anthropic's document part by part, and what changed from version 1; the other half of the delta.</span></a>
+      <a href="https://idvorkin-ai-tools.github.io/claude-constitution-field-map/parts/principals.html#who" target="_blank" rel="noopener"><b>Claude's principals: Anthropic, operators, users</b><span>The constitution's answer to "who gives orders", the counterpart of part 02's ladder.</span></a>
+      <a href="https://idvorkin-ai-tools.github.io/constitutional-ai-field-map/" target="_blank" rel="noopener"><b>Constitutional AI, mapped</b><span>The 2022 paper and the road from sixteen sentences to version 1 of Claude's constitution (January 2026).</span></a>
       <a href="https://idvorkin-ai-tools.github.io/instruction-hierarchy-field-map/" target="_blank" rel="noopener"><b>The instruction hierarchy, mapped</b><span>The research behind the spec's ladder: training models to rank system over user over tool text.</span></a>
       <a href="https://idvorkin-ai-tools.github.io/instruction-hierarchy-field-map/ladder.html" target="_blank" rel="noopener"><b>The privilege ladder, explorable</b><span>Move one instruction between the system, user and tool rungs and watch which rule decides. The research version of this map's part 02.</span></a>
       <a href="https://idvorkin-ai-tools.github.io/instruction-hierarchy-field-map/paper/model-spec.html" target="_blank" rel="noopener"><b>The chain of command, read against the research</b><span>The instruction-hierarchy map's page on this spec, tied back to the papers. It reads the 2026-08-18 version; this map reads 2026-10-29.</span></a>
